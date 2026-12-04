@@ -6,6 +6,8 @@ Aplicação de página única (SPA) em **React** sobre o açaí de Belém: os ti
 
 Projeto da disciplina **Laboratório de Desenvolvimento Web** (CESUPA, Ciência da Computação, Profa. Suzana Sousa).
 
+### 🌐 [Ver o site no ar](https://lucasqgomes07-commit.github.io/ouro-do-para/)
+
 <p>
   <img src="https://img.shields.io/badge/React-19-0A0A0A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React 19" />
   <img src="https://img.shields.io/badge/React_Router-7-0A0A0A?style=for-the-badge&logo=reactrouter&logoColor=F44250" alt="React Router 7" />
@@ -59,6 +61,10 @@ npm start
 ```
 
 O site abre em `http://localhost:3000`. Para gerar a versão de produção, use `npm run build`.
+
+## 🚀 Publicação
+
+O site está publicado no **GitHub Pages** a partir da pasta `docs/`. Para atualizar, rode `npm run build`, copie o conteúdo de `build/` para `docs/` (incluindo uma cópia do `index.html` como `404.html`, para que as rotas funcionem ao abrir um link direto) e envie as mudanças.
 
 ## 👤 Autor
 
