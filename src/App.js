@@ -6,7 +6,7 @@ import Sobre from './pages/Sobre/Sobre';
 
 function App() {
   return (
-    <BrowserRouter>
+    <BrowserRouter basename={process.env.PUBLIC_URL}>
       <Routes>
         <Route element={<Layout />}>
           <Route path="/" element={<Home />} />
