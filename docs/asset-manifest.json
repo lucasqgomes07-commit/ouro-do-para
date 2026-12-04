@@ -1,0 +1,17 @@
+{
+  "files": {
+    "main.css": "/ouro-do-para/static/css/main.5cd95462.css",
+    "main.js": "/ouro-do-para/static/js/main.7de7c9aa.js",
+    "static/media/acai2.webp": "/ouro-do-para/static/media/acai2.93d9084dd59ab023717d.webp",
+    "static/media/colheita.webp": "/ouro-do-para/static/media/colheita.b26701e83068398237ac.webp",
+    "static/media/acai1.jpg": "/ouro-do-para/static/media/acai1.c0ffb2d9c962766dc6d4.jpg",
+    "static/media/acai-fino.jpg": "/ouro-do-para/static/media/acai-fino.bb021c09b0ace1681589.jpg",
+    "index.html": "/ouro-do-para/index.html",
+    "main.5cd95462.css.map": "/ouro-do-para/static/css/main.5cd95462.css.map",
+    "main.7de7c9aa.js.map": "/ouro-do-para/static/js/main.7de7c9aa.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.5cd95462.css",
+    "static/js/main.7de7c9aa.js"
+  ]
+}
